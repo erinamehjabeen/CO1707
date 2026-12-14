@@ -1,0 +1,59 @@
+<!-- Declares that this document uses HTML5-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Specifies which character set the webpage uses. UTF-8 allows the browser to display letters and special symbols,
+         such as £ and ©, correctly.-->
+    <meta charset="UTF-8">
+    <!-- The webpage automatically adjusts its width to match the screen size of the device being used -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Gives a short page description for metadata -->
+    <meta name="description" content="University of Lancashire Students' Union Shop">
+    <!-- Connects the external CSS file to this HTML page -->
+    <link rel="stylesheet" href="stylesheet.css">
+    <!-- This sets the title displayed in the browser tab -->
+    <title>Student Shop | Home</title>
+</head>
+<body>
+    <!-- Semantic header element is used for the top section of the website -->
+    <header class="site-header">
+        <!-- This keeps the header's content neatly aligned in the centre of the webpage inside the container -->
+        <div class="container">
+            <!-- Displays the shop logo using a relative image path -->
+            <div class="logo">
+                <img src="resources_2026/images/logo.png" alt="University of Lancashire Logo">
+                <h1 class="shop-title">Student Shop</h1>
+            </div>
+
+            <!--Creates the main navigation bar using <nav> and an unordered list to organise the links.-->
+            <nav aria-label="Main Navigation">
+                <!-- It groups the website navigation links. id="nav-menu" allows JavaScript to find and show or hide the navigation menu. -->
+                <ul class="nav-menu" id="nav-menu">
+                    <!-- It creates a clickable hyperlink-->
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!--Contains the main homepage content inside the semantic <main> element. -->
+    <main class="Content">
+        <!-- section groups related homepage content together -->
+        <section class="TextBody">
+            <!-- Main welcome heading -->
+            <h2 class="homepageTitle">Welcome Students!</h2>
+        </section>
+    </main>
+
+    <!-- footer creates the bottom section of the webpage-->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 University of Lancashire Student Union. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!-- Declares the document as HTML5. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Sets character encoding to UTF-8, allowing special characters such as the £ symbol to display correctly -->
+    <meta charset="UTF-8">
+    <!--Makes the page adapt to the device's screen width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Connects the external stylesheet for the website design -->
+    <link rel="stylesheet" href="stylesheet.css">
+    <!--Sets the initial browser tab title. The ID allows items.js to change this title according to the jumper selected by the visitor-->
+    <title id="title">Student Shop | Item Details</title>
+</head>
+<body>
+    <!-- Shared website header-->
+    <header class="site-header">
+         <!-- Displays the university logo. -->
+        <div class="container">
+            <div class="logo">
+                <img src="resources_2026/images/logo.png" alt="University of Lancashire Logo">
+                <h1 class="shop-title">Student Shop</h1>
+            </div>
+
+            <!-- Navigation section. -->
+            <nav aria-label="Main Navigation">
+                <!-- Mobile menu button using inline onclick -->
+                <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <!-- Navigation links. -->
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!--  Main content of the item details page. -->
+    <main class="Content">
+        <div class="container">
+            <!-- Back link to products page -->
+            <div class="breadcrumb-bar">
+                <a href="products.html">&larr; Back to Products</a>
+            </div>
+
+            <!-- Empty container where items.js dynamically inserts the selected jumper's dtails. JavaScript finds this element using its ID. -->
+            <div id="itemsMain"></div>
+        </div>
+    </main>
+
+    <!-- Shared 3-column footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p>Email: union.shop@uclan.ac.uk</p>
+                    <p>Phone: 44 (0)1772 892000</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Location</h3>
+                    <p>University of Lancashire</p>
+                    <p>Preston PR1 2HE, UK</p>
+                </div>
+
+                <div class="footer-col footer-note">
+                    <h3>Links</h3>
+                    <p><a href="https://www.uclansu.co.uk/" target="_blank" rel="noopener noreferrer">Students' Union Website</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 University of Lancashire Student Union. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!--Loads items.js after the HTML elements have been created so JavaScript can access them -->
+    <script src="items.js"></script>
+</body>
+</html>

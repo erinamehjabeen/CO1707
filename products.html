@@ -1,0 +1,58 @@
+<!-- Declares HTML5. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--  Sets character encoding to UTF-8, allowing special characters such as the £ symbol to display correctly -->
+    <meta charset="UTF-8">
+    <!-- Makes the page adapt to the device's screen width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Gives search engines a short description of this page-->
+    <meta name="description" content="Browse discounted legacy jumpers">
+    <!--Connects the external CSS file for styling -->
+    <link rel="stylesheet" href="stylesheet.css">
+    <!-- Browser tab title -->
+    <title>Student Shop | Products</title>
+</head>
+<body>
+    <!-- Shared header bar -->
+    <header class="site-header">
+        <div class="container">
+            <!-- Displays the university logo with alternative text -->
+            <div class="logo">
+                <img src="resources_2026/images/logo.png" alt="University of Lancashire Logo">
+                <h1 class="shop-title">Student Shop</h1>
+            </div>
+
+            <!-- Navigation section -->
+            <nav aria-label="Main Navigation">
+                <!--Navigation lists-->
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main products page showing jumpers only -->
+    <main class="Content">
+        <div class="container">
+            <!-- Page heading -->
+            <h2 class="page-heading"> Jumpers</h2>
+
+            <!-- Empty container where mainscript.js dynamically generates the product cards -->
+            <div id="Main" aria-live="polite"></div>
+        </div>
+    </main>
+
+    <!-- Shared 3-column footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 University of Lancashire Student Union. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
