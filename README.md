@@ -16,9 +16,9 @@ On load, `mainscript.js` is called to set up the function `toggleMenu()` to show
 ### products.html 
 All available Jumpers are displayed. This is achieved by iterating over the array `mainArr` defined in `mainscript.js`. Each product shows its current stock level, and users may choose to filter the display.
 
-Styling: All products are displayed as cards within a flex container, which wraps as appropriate. Out of stock items have an `opacity` of 0.55.
+Styling: All products are displayed as cards within a flex container, which wraps as appropriate.
 
-When the page loads, `mainscript.js` creates the required number of product cards and populates them with data from `mainArr`. The user can then filter by stock status. If an item is chosen, relevant information is stored in `sessionStorage` so that it can be displayed on `item.html`. Any items currently in stock are also added to `localStorage`. The function `toggleMenu()` is also set up here.
+When the page loads, `mainscript.js` creates the required number of product cards and populates them with data from `mainArr`. The user can then filter by stock status. If an item is chosen, relevant information is stored in `sessionStorage` so that it can be displayed on `item.html`. In-stock items can be added to `localStorage` when the user clicks Add to Cart. The function `toggleMenu()` is also set up here.
 
 ### item.html 
 This page displays the chosen item from `sessionStorage`. The user can specify a desired quantity and click "Add to Cart". It does not appear in the main navigation bar.
