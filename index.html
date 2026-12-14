@@ -27,6 +27,12 @@
 
             <!--Creates the main navigation bar using <nav> and an unordered list to organise the links.-->
             <nav aria-label="Main Navigation">
+                <!-- Allows users to open and close the mobile menu by clicking a button that calls the toggleMenu() function in mainscript.js. -->
+                <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
                 <!-- It groups the website navigation links. id="nav-menu" allows JavaScript to find and show or hide the navigation menu. -->
                 <ul class="nav-menu" id="nav-menu">
                     <!-- It creates a clickable hyperlink-->
@@ -44,16 +50,81 @@
         <section class="TextBody">
             <!-- Main welcome heading -->
             <h2 class="homepageTitle">Welcome Students!</h2>
+
+            <!-- Groups the introductory paragraphs together -->
+            <div class="intro-text">
+                <p class="homepage">
+                    Welcome to the University of Lancashire Student Union Shop! 
+                <p class="homepage">
+                    Are you looking for high quality university merchandise at reasonable prices?
+                    You've come to the right place! As the University of Lancashire has recently rebranded , the Student Union Shop is offering discounted university merchandise.
+                    Take a look at our selection of University of Lancashire jumpers and take advantage of the special discounts on a few products. 
+                    Get your preferred university merchandise before they sell out!
+                </p>
+            </div>
+
+            <!-- Local video using HTML5 <video> and <source> -->
+            <figure class="video-block">
+                <figcaption class="video-caption">Together</figcaption>
+                <div class="videoEmbed">
+                    <video controls>
+                        <source src="resources_2026/video/video.mp4" type="video/mp4">
+                        <!-- Fallback text displayed if the browser cannot support the video element.-->
+                        Your browser does not support the HTML5 video tag.
+                    </video>
+                </div>
+            </figure>
+
+            <!-- Embedded YouTube video using HTML5 <iframe> -->
+            <figure class="video-block">
+                <figcaption class="video-caption">Join our global community</figcaption>
+                <div class="videoIframe">
+                    <!-- It embeds external content inside the current webpage-->
+                    <iframe
+                        src="https://www.youtube.com/embed/EI_lco-qdw8?si=gzHVNMGVIgRIG9DE"
+                        title="University of Lancashire Students' Union - Join our global community"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </figure>
         </section>
     </main>
 
     <!-- footer creates the bottom section of the webpage-->
     <footer>
         <div class="container">
+            <div class="footer-top">
+                <!-- Left footer column: contact details -->
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p>Email: union.shop@uclan.ac.uk</p>
+                    <p>Phone: 44 (0)1772 892000</p>
+                </div>
+
+                <!-- Middle footer column: location details -->
+                <div class="footer-col">
+                    <h3>Location</h3>
+                    <p>University of Lancashire</p>
+                    <p>Preston PR1 2HE, UK</p>
+                </div>
+
+                <!-- Right footer column: promotional stock note -->
+                <div class="footer-col footer-note">
+                    <h3>Links</h3>
+                    <p><a href="https://www.uclansu.co.uk/" target="_blank" rel="noopener noreferrer">Students' Union Website</a></p>
+                </div>
+            </div>
+
+            <!-- Bottom copyright row -->
             <div class="footer-bottom">
                 <p>&copy; 2026 University of Lancashire Student Union. All rights reserved.</p>
             </div>
         </div>
     </footer>
+
+    <!-- Loads mainscript.js from the same folder -->
+    <script src="mainscript.js"></script>
 </body>
 </html>

@@ -1,8 +1,6 @@
-<!-- Declares HTML5. -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Sets character encoding to UTF-8, allowing special characters such as the £ symbol to display correctly. -->
     <meta charset="UTF-8">
     <!--Makes the page adapt to the device's screen width-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,6 +23,12 @@
 
             <!--Navigation area with an accessible name-->
             <nav aria-label="Main Navigation">
+                <!-- Mobile menu button using inline onclick -->
+                <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
                 <!--Unordered list containing navigation links-->
                 <ul class="nav-menu" id="nav-menu">
                     <li><a href="index.html">Home</a></li>
@@ -40,18 +44,68 @@
         <div class="container">
             <h2 class="page-heading">Your Shopping Cart</h2>
 
-            <!-- Cart items filled by cart.js using DOM innerHTML -->
-            <div id="CartItems"></div>
+            <!-- Groups the cart items and order summary -->
+            <div class="cart-layout">
+                <!-- Cart items filled by cart.js using DOM innerHTML -->
+                <div id="CartItems"></div>
+
+                <!-- Right-side summary box with discount code and totals -->
+                <aside id="cartSummary" class="cart-summary">
+                    <h3>Summary</h3>
+
+                    <!-- Discount code field and inline onclick button -->
+                    <label for="discount-code">Discount Code (SAVE10 = 10% off):</label>
+                    <div class="discount-row-input">
+                        <input type="text" id="discount-code" placeholder="Enter code">
+                        <button type="button" id="apply-discount" class="btn" onclick="applyDiscount()">Apply</button>
+                    </div>
+                    <!-- Discount feedback message -->
+                    <p id="discount-message" class="discount-msg"></p>
+
+                    <!-- Subtotal, discount, and final total -->
+                    <div class="summary-totals">
+                        <p>Subtotal: <span id="cartSubtotal">£0.00</span></p>
+                        <p>Discount: <span id="cartDiscount">-£0.00</span></p>
+                        <p id="cartTotal" class="cart-total">Total: £0.00</p>
+                    </div>
+
+                    <!-- Clear cart and continue shopping controls -->
+                    <button type="button" id="clearCartBtn" class="clear-cart-btn" onclick="clearCart()">Clear Cart</button>
+                    <a href="products.html" class="continue-btn">Continue Shopping</a>
+                </aside>
+            </div>
         </div>
     </main>
 
     <!-- Shared 3-column footer -->
     <footer>
         <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p>Email: union.shop@uclan.ac.uk</p>
+                    <p>Phone: 44 (0)1772 892000</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Location</h3>
+                    <p>University of Lancashire</p>
+                    <p>Preston PR1 2HE, UK</p>
+                </div>
+
+                <div class="footer-col footer-note">
+                    <h3>Links</h3>
+                    <p><a href="https://www.uclansu.co.uk/" target="_blank" rel="noopener noreferrer">Students' Union Website</a></p>
+                </div>
+            </div>
+
             <div class="footer-bottom">
                 <p>&copy; 2026 University of Lancashire Student Union. All rights reserved.</p>
             </div>
         </div>
     </footer>
+
+    <!-- Loads cart.js after the HTML elements have been created so JavaScript can access them -->
+    <script src="cart.js"></script>
 </body>
 </html>

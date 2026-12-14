@@ -90,6 +90,24 @@ body {
     transform: scale(0.97);
 }
 
+/* Hides hamburger button on desktop screens */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+}
+
+/* Draws the three horizontal bars inside the hamburger button */
+.hamburger span {
+    width: 24px;
+    height: 3px;
+    background-color: #34516C;
+    margin: 3px 0;
+}
+
 /* Expands main area to push footer to bottom */
 .Content {
     flex: 1;
@@ -105,6 +123,614 @@ body {
     font-size: 1.85rem;
 }
 
+/* Sets the width and centres the home page content */
+.TextBody {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Styles the welcome heading on index.html */
+h2.homepageTitle {
+    color: rgb(0, 127, 176);
+    text-align: center;
+    margin: 0 0 1rem 0;
+}
+
+/* Centres introductory text container*/
+.intro-text {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto 2rem auto;
+    padding: 1.25rem 1.75rem;
+    background-color: #53B7E8;
+    border: 1px solid #007FB0;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Styles home page paragraphs */
+p.homepage {
+    text-align: center;
+    line-height: 1.5;
+    margin: 0.5rem 0;
+}
+
+/* Styles video containers on index.html */
+.video-block {
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto 2.5rem auto;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Styles video caption text */
+.video-caption {
+    color: rgb(242, 190, 26);
+    font-size: 1.25rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 0.75rem;
+}
+
+/* Full-width wrappers for local video and YouTube iframe */
+.videoEmbed,
+.videoIframe {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Styles local HTML5 <video> element */
+.videoEmbed video {
+    width: 100%;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Sets the width of the video containers */ 
+.videoIframe iframe {
+    width: 100%;
+    height: 22rem;
+    border: 0;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Styles stock filter bar on products.html */
+.filter-box {
+    background-color: #A4D3F2;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    color: #34516C;
+}
+
+/* Styles the stock filter dropdown menu */
+.filter-box select {
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: 1px solid #0099D2;
+    background-color: white;
+}
+
+/* Arranges product cards in three columns */
+#Main {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+/* Styles each individual product card container */
+.product {
+    padding: 1rem;
+    border: 1px solid #007FB0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Slight lift on card hover */
+.product:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Makes products that are out of stock look faded */
+.product.out-of-stock {
+    opacity: 0.55;
+}
+
+/* Arranges card contents vertically and centres text */
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+    gap: 0.5rem;
+}
+
+/* Sets the size of product images */
+img.arrPic {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Styles the product name */
+.arrName {
+    margin: 0.25rem 0;
+    color: #34516C;
+    font-size: 1.1rem;
+}
+
+/* Styles the product description */
+.arrDesc {
+    margin: 0.25rem 0;
+    font-size: 0.88rem;
+    color: #577A9B;
+    line-height: 1.4;
+    flex: 1;
+}
+
+/* Styles the product price */
+.arrPrice {
+    margin: 0.25rem 0;
+    font-weight: bold;
+    font-size: 1.05rem;
+    color: #BE1622;
+}
+
+/* Styles stock status label */
+.arrStock {
+    font-size: 0.85rem;
+    color: #34516C;
+    font-weight: 600;
+}
+
+/* Row holding View Item and Add to Cart buttons under each card */
+.card-actions {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+/* Sets the shared style of product card buttons */
+.card-actions button {
+    flex: 1;
+    padding: 0.55rem 0.75rem;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Styling for View Item button */
+.detailsBtn {
+    background-color: #007FB0;
+    color: white;
+}
+
+/* Hover colour for View Item button */
+.detailsBtn:hover {
+    background-color: #0099D2;
+}
+
+/* Red styling for Add to Cart button */
+.arrButton {
+    background-color: #BE1622;
+    color: white;
+}
+
+/* Hover colour for enabled Add to Cart button */
+.arrButton:hover:not(:disabled) {
+    background-color: #F47721;
+}
+
+/* Greyed-out style for disabled out-of-stock button */
+.arrButton:disabled {
+    background-color: #C7CBDA;
+    cursor: not-allowed;
+}
+
+/* Adds space below the Back to Products link */
+.breadcrumb-bar {
+    margin-bottom: 20px;
+}
+
+/* Styles Back to Products and Continue Shopping links */
+.breadcrumb-bar a,
+.back-btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: white;
+    color: #34516C;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    border: 1px solid white;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Changes the links and buttons when hovered over */
+.breadcrumb-bar a:hover,
+.back-btn:hover {
+    background-color: #007FB0;
+    color: white;
+    border-color: #0099D2;
+}
+
+/* Places the item image and details in a flexible two-column layout */
+.item-detail-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    align-items: flex-start;
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* Image box on item.html */
+.item-image-box {
+    flex: 1 1 320px;
+    max-width: 440px;
+    text-align: center;
+}
+
+/* Large item image on item.html */
+.item-detail-img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid white;
+}
+
+/* Info column on item.html */
+.item-info-box {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Item heading on item.html */
+.item-title {
+    font-size: 1.75rem;
+    color: black;
+}
+
+/* Item price on item.html */
+.item-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #BE1622;
+}
+
+/* Sets the size and appearance of the quantity input */
+.qty-input {
+    width: 80px;
+    padding: 8px;
+    border: 1px solid white;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+/* Add to Cart button on item.html */
+.add-to-cart-btn {
+    align-self: flex-start;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    background-color: #BE1622;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Hover colour for Add to Cart button on item.html */
+.add-to-cart-btn:hover:not(:disabled) {
+    background-color: #F47721;
+}
+
+/* Disabled style when item is out of stock */
+.add-to-cart-btn:disabled {
+    background-color: #C7CBDA;
+    cursor: not-allowed;
+}
+
+/* Styles the message area shown when an item cannot be displayed */
+.empty-item {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+/* Two-column grid on cart.html: items (2fr) and summary sidebar (1fr) */
+.cart-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* Vertical stack of cart rows */
+#CartItems {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Individual cart item row */
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: white;
+    border: 1px solid #C7CBDA;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Thumbnail image inside each cart row */
+.cart-item-img {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid white;
+    flex-shrink: 0;
+}
+
+/* Text details column inside cart row */
+.cart-item-details {
+    flex: 1;
+}
+
+/* Item title inside cart row */
+.cart-item-title {
+    font-size: 1.05rem;
+    color: black;
+    margin-bottom: 4px;
+}
+
+/* Unit price label inside cart row */
+.cart-item-unit {
+    font-size: 0.88rem;
+    color: black;
+    margin-bottom: 4px;
+}
+
+/* Row total price inside cart row */
+.cart-item-price {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #BE1622;
+}
+
+/* Container around '-' and '+' quantity buttons */
+.qty-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    border: 1px solid white;
+}
+
+/* Styling for '-' and '+' buttons */
+.qty-btn {
+    width: 28px;
+    height: 28px;
+    border: none;
+    border-radius: 4px;
+    background-color: #577A9B;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Hover colour for '-' and '+' buttons */
+.qty-btn:hover {
+    background-color: #0099D2;
+}
+
+/* Quantity number display */
+.qty-count {
+    min-width: 22px;
+    text-align: center;
+    font-weight: bold;
+    color: black;
+}
+
+/* Remove item button styling */
+.remove-item-btn {
+    padding: 8px 12px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #BE1622;
+    background-color: white;
+    border: 1px solid #BE1622;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Hover state for Remove item button */
+.remove-item-btn:hover {
+    background-color: #BE1622;
+    color: white;
+}
+
+/* Empty cart box styling */
+.empty-cart {
+    text-align: center;
+    padding: 36px 20px;
+    background-color: white;
+    border: 1px solid #919CAD;
+    border-radius: 8px;
+}
+
+/* Spacing below empty cart message */
+.empty-cart p {
+    margin-bottom: 16px;
+    color: #34516C;
+}
+
+/* Right-side cart summary box */
+#cartSummary.cart-summary {
+    background-color: white;
+    border: 1px solid #34516C;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Summary panel heading */
+#cartSummary h3 {
+    color: black;
+    font-size: 1.25rem;
+    border-bottom: 1px solid #34516C;
+    padding-bottom: 8px;
+}
+
+/* Discount code input and Apply button row */
+.discount-row-input {
+    display: flex;
+    gap: 6px;
+}
+
+/* Discount text input styling */
+.discount-row-input input {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #53B7E8;
+    border-radius: 4px;
+}
+
+/* Apply discount button styling */
+.discount-row-input .btn {
+    background-color: #BE1622;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Hover colour for Apply button */
+.discount-row-input .btn:hover {
+    background-color: #0099D2;
+}
+
+/* Styles the message shown after using a discount code */
+.discount-msg {
+    font-size: 0.88rem;
+    font-weight: bold;
+    min-height: 1.1em;
+}
+
+/* Arranges the price details in a column */
+.summary-totals {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 8px;
+    border-top: 1px solid #53B7E8;
+}
+
+/* Places each price label on the left and its amount on the right */
+.summary-totals p {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.98rem;
+}
+
+/* Final total styling */
+.cart-total {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #BE1622;
+    margin-top: 4px;
+}
+
+/* Shared width and button shape for Clear Cart and Continue Shopping */
+.clear-cart-btn,
+.continue-btn {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Clear Cart button styling */
+.clear-cart-btn {
+    background-color: #0099D2;
+    color: white;
+    border: none;
+}
+
+/* Hover state for Clear Cart button */
+.clear-cart-btn:hover {
+    background-color: #007FB0;
+}
+
+/* Continue Shopping link button styling */
+.continue-btn {
+    background-color: #34516C;
+    color: white;
+    border: 1px solid #0099D2;
+}
+
+/* Hover state for Continue Shopping link button */
+.continue-btn:hover {
+    background-color: #53B7E8;
+    color: white;
+    border-color: #53B7E8;
+}
+
 /* 3-column footer with red top border */
 footer {
     background-color: #007FB0;
@@ -115,9 +741,104 @@ footer {
     width: 100%;
 }
 
+/* Three-column grid inside footer */
+.footer-top {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: start;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(145, 159, 173);
+}
+
+/* Footer column headings */
+.footer-col h3 {
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+/* Footer paragraphs */
+.footer-col p {
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+/* Aligns third footer column to the right */
+.footer-note {
+    text-align: right;
+}
+
 /* Centres copyright text below divider */
 .footer-bottom {
     text-align: center;
     padding-top: 18px;
     font-size: 0.9rem;
+}
+
+/* Tablet breakpoint: 2-column product grid and 1-column cart layout */
+@media (max-width: 900px) {
+    #Main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile breakpoint: shows hamburger menu, stacks footer columns */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background-color: white;
+        padding: 12px;
+        border-bottom: 3px solid black;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-note {
+        text-align: left;
+    }
+
+    .videoIframe iframe {
+        height: 14rem;
+    }
+}
+
+/* Small mobile breakpoint: 1-column product grid and stacked cart row */
+@media (max-width: 600px) {
+    #Main {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-item-img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .remove-item-btn {
+        width: 100%;
+    }
 }
