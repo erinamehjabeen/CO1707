@@ -14,7 +14,7 @@ All styling is contained within `stylesheet.css` and makes extensive use of flex
 On load, `mainscript.js` is called to set up the function `toggleMenu()` to show and hide the mobile menu.
 
 ### products.html 
-All available Legacy Jumpers are displayed. This is achieved by iterating over the array `mainArr` defined in `mainscript.js`. Each product shows its current stock level, and users may choose to filter the display.
+All available Jumpers are displayed. This is achieved by iterating over the array `mainArr` defined in `mainscript.js`. Each product shows its current stock level, and users may choose to filter the display.
 
 Styling: All products are displayed as cards within a flex container, which wraps as appropriate. Out of stock items have an `opacity` of 0.55.
 
@@ -47,11 +47,11 @@ To view changes made at each stage of development, go to the project page on Git
 
 ## Some accessibility features 
 A range of appropriate HTML5 landmark tags have been used throughout to allow screen readers and other aids to easily locate and move between different areas of a page.
-Text is generally white (#FFFFFF) against a dark red (#BE1622) or dark blue (#34516C) background. Where it is necessary to indicate the level of stock remaining, the words Good Stock, Last Few and Out of Stock are used. In addition, out-of-stock items are shown with 0.55 opacity. So it is not just the colour used, but also the opacity, that indicates lack of stock.
-All images have suitable alt attributes, all input fields have a corresponding label and the mobile menu button has `aria-expanded`. All elements can also be highlighted when focused, using `:focus-visible`.
+Where it is necessary to indicate the level of stock remaining, the words Good Stock, Last Few and Out of Stock are used. In addition, out-of-stock items are shown.
+All images have suitable alt attributes, all input fields have a corresponding label and the mobile menu button has `aria-label`. All elements can also be highlighted when focused, using `:focus-visible`.
 
 ## Validation & Unresolved Issues
 - `index.html`, `products.html`, `item.html`, and `cart.html` were validated using the W3C Markup Validation Service (`https://validator.w3.org/`).
-- `style.css` was validated using the W3C CSS Validation Service (`https://jigsaw.w3.org/css-validator/`).
+- `stylesheet.css` was validated using the W3C CSS Validation Service (`https://jigsaw.w3.org/css-validator/`).
 - **Unresolved Errors:** None (all HTML and CSS validation checks passed with zero errors).
 
